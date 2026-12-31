@@ -146,7 +146,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         }
     }
 
-    // Vérifier l'identifiant de l'ouvrage
+
+
+    // Vérifier l'id de l'ouvrage
 
     $idOuvrage = null;
 
@@ -179,7 +181,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         }
     }
 
-//ajouter un ouvrage ou modefier
+    //ajouter un ouvrage ou modefier
 
     if (empty($errors)) {
 
@@ -263,7 +265,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
             $pdo->commit();
 
-            // Redirection après succès
+            // Redirection après succès...
 
             $message = isset($_POST['id_ouvrage']) ? 'modified' : 'added';
 
